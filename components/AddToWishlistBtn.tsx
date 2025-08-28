@@ -54,7 +54,7 @@ const AddToWishlistBtn = ({ product, slug }: AddToWishlistBtnProps) => {
                 slug: product?.slug,
                 stockAvailabillity: product?.inStock,
               });
-              toast.success("Product added to the wishlist");
+              toast.success("Item added to the wishlist");
             })
         );
     } else {
